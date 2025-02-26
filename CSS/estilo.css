@@ -1,0 +1,41 @@
+p {
+    color: red;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: blueviolet;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.teste{
+    color: aquamarine;
+}
+
+.negrito{
+    font-weight: bold;
+}
+
+.mark{
+    background-color: yellow;
+}
+
+.strong{
+    font-weight: bold;
+}   
+
+.del{
+    text-decoration: line-through;
+}
+
+.sub{
+    text-decoration: underline;
+}
+
+.ins{
+    text-decoration: underline;
+}
